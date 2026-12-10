@@ -406,7 +406,7 @@ fn void openFailures(ref Tally t, const ref FreeType ft)
     };
 }
 
-fn int32 main()
+fn uint8 main()
 {
     Tally t = Tally.zero();
     Result<FreeType, FreeTypeError> started = FreeType.init();

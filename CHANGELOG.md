@@ -5,6 +5,11 @@ this package follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Fixed
+
+- The README's example declares `fn uint8 main()`, the exit status kama has required since 0.9.690. The example
+  with `fn int32 main()` did not compile. In the repository, not the package: so does the test program.
+
 ## [0.1.0] — unreleased
 
 The first version. FreeType was previously fetched and built by CMake inside `@kama/rmlui` (and in

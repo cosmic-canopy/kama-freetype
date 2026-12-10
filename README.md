@@ -17,7 +17,7 @@ into your program, so there is nothing to install on any target.
 import { core::println, freetype::FreeType, freetype::FreeTypeError, freetype::Face, freetype::Glyph,
          freetype::Hinting };
 
-fn int32 main()
+fn uint8 main()
 {
     Result<FreeType, FreeTypeError> started = FreeType.init();
     FreeType ft = match (give started) { case Ok(value: f): give f; case Err(error: e): { return 1; } };
